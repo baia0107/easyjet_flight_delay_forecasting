@@ -1,0 +1,5 @@
+Series,n,ADF p-value,ADF says,KPSS p-value,KPSS says
+Original,307,0.0021295240150093256,stationary,0.1,stationary
+First difference,306,0.00011226772798746828,stationary,0.1,stationary
+Seasonal difference (lag 12),295,0.00041190194281133746,stationary,0.1,stationary
+First + seasonal difference,294,2.825212018824208e-09,stationary,0.1,stationary
