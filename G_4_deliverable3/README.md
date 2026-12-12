@@ -20,11 +20,12 @@ The analysis uses data up to **July 2026**. August and September 2026 are held o
 
 ```
 G_4_deliverable3/
-├── easyJet_Gatwick_Deliverable3.ipynb   # full analysis (Parts I–III)
-├── datasets_iniciais/                   # raw monthly CAA files
-├── dados_consolidados/                  # consolidated and monthly series 
-├── resultados_d2/                       # tables from Part II 
-├── resultados_d3/                       # tables from Part III 
+├── easyJet_Gatwick_Deliverable3.ipynb       # full analysis (Parts I–III)
+├── datasets_iniciais/                       # raw monthly CAA files
+├── dados_consolidados/                      # consolidated and monthly series 
+├── resultados_d2/                           # tables from Part II 
+├── resultados_d3/                           # tables from Part III 
+├── easyJet_Gatwick_Final_presentation.pdf   # presentation slides
 ├── requirements.txt
 └── README.md
 ```
